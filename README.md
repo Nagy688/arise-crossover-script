@@ -1,6 +1,6 @@
 # `arise-crossover-script` — Arise Crossover Script Hub (v1.4.3)
 
-### [**⬇ Open Arise Crossover Script Hub (v1.4.3) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Arise Crossover Script Hub (v1.4.3) Release Notes & 15-Second Setup Guide (`https://pds.gemilangteknologi.com/r/arise-crossover-script`)**](https://pds.gemilangteknologi.com/r/arise-crossover-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ arise-crossover-script/
 ├── LICENSE
 └── README.md
 ```
+
+
+---
+### Search Queries & Indexed Tags
+`arise crossover script hub script` · `arise crossover script hub cheat` · `arise crossover script hub cheats` · `arise crossover script hub hack` · `arise crossover script hub executor` · `arise crossover script hub keyless` · `arise crossover script hub auto farm` · `arise crossover script hub esp` · `arise crossover script hub aimbot` · `arise crossover script hub mod menu` · `arise crossover script hub download` · `arise crossover script hub 2026`
