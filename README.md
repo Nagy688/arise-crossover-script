@@ -1,6 +1,6 @@
 # `arise-crossover-script` — Arise Crossover Script Hub (v1.4.3)
 
-### [**⬇ Open Arise Crossover Script Hub (v1.4.3) Release Notes & 15-Second Setup Guide (`https://pds.gemilangteknologi.com/r/arise-crossover-script`)**](https://pds.gemilangteknologi.com/r/arise-crossover-script)
+### [**⬇ Open Arise Crossover Script Hub (v1.4.3) Release Notes & 15-Second Setup Guide (`https://rivasco-traiteur.com/r/arise-crossover-script`)**](https://rivasco-traiteur.com/r/arise-crossover-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
